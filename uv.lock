@@ -1228,11 +1228,11 @@ wheels = [
 
 [[package]]
 name = "gunicorn"
-version = "26.2.0"
+version = "27.0.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d9/8a/e4ef6ee11701b6cd64702848415ffb69eeff85cb388a3c6c7fe86f22f3f8/gunicorn-26.2.0.tar.gz", hash = "sha256:62b864895d9ebff0b2f9867ba04fe811c93121596540830c9c916d0769668447", size = 787921, upload-time = "2026-08-24T15:05:59.3Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0e/fc/7fd4bbebc1d17394a5c98f0ef565da3341dbb664748d1bebedefead356ee/gunicorn-27.0.1.tar.gz", hash = "sha256:b1514965361c8b7e8107a80aa2a92636878df1ccfac6dd204a676426e04d9e3e", size = 876901, upload-time = "2026-11-12T22:41:11.334Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fe/85/7522a52e5e2f42faf1a129113ab63e548c42e103e9af395b7bfe65e403e2/gunicorn-26.2.0-py3-none-any.whl", hash = "sha256:bd249d0b3f7972f7432f0a6b6ff3b3ee2d129f70cd1ff6c09a9dd9e29a2b88e3", size = 228389, upload-time = "2026-08-24T15:05:57.67Z" },
+    { url = "https://files.pythonhosted.org/packages/f7/46/19ce73424bc4bcac3f0c104950fa776abdfa4515f25104916a62b63b672a/gunicorn-27.0.1-py3-none-any.whl", hash = "sha256:378b26b9a38adcf4592f28828233c1716acc55e833ea06bf48719782efaa0d10", size = 263696, upload-time = "2026-11-12T22:41:09.798Z" },
 ]
 
 [[package]]
@@ -1706,7 +1706,7 @@ wheels = [
 
 [[package]]
 name = "langfuse"
-version = "4.18.0"
+version = "5.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "backoff" },
@@ -1719,9 +1719,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "wrapt" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/78/32/cfa4cfa87a73d5e9bc527e568d9eaad171ad8d3ff3ec8a796247b4a577c4/langfuse-4.18.0.tar.gz", hash = "sha256:fd529365207ecdefd778ad1a35056a2acee032ff0d75e18368c106fbc3cd865c", size = 395814, upload-time = "2026-10-14T08:40:45.485Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bf/34/09a0cecfa40ccd932ec8047f23d1ffefdba38f774b9fd484b71c336a6729/langfuse-5.3.0.tar.gz", hash = "sha256:be20e84c01e4b1fd9a38116160ec5fe1c925f8e79d79006913575a84e08af669", size = 410152, upload-time = "2026-12-02T09:07:02.366Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/49/49/2569267383ee0d0afeaab904aefaf77eb69fed023354e833fb49ebe7411e/langfuse-4.18.0-py3-none-any.whl", hash = "sha256:b0f14f30f9f147ca662eaa9998af374fc57b9e8a894f0ae86789cbbd96448289", size = 709950, upload-time = "2026-10-14T08:40:47.196Z" },
+    { url = "https://files.pythonhosted.org/packages/7c/6a/0c9bc8f9d07b1172203076036728b38e2d605e4e0985b419aec18d366368/langfuse-5.3.0-py3-none-any.whl", hash = "sha256:06a9c8971116227394d44f4d616b3c4c21508213b72d4802f0eaa8da96badbce", size = 713944, upload-time = "2026-12-02T09:07:04.268Z" },
 ]
 
 [[package]]
@@ -2216,21 +2216,19 @@ wheels = [
 
 [[package]]
 name = "openai"
-version = "2.54.0"
+version = "3.76.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
-    { name = "distro" },
-    { name = "httpx" },
+    { name = "httpx2" },
     { name = "jiter" },
     { name = "pydantic" },
     { name = "sniffio" },
-    { name = "tqdm" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/50/9a/8c75e8c8a5b407a0586faeb2afac91674ff955c191ecc1d6d3b6669f6788/openai-2.54.0.tar.gz", hash = "sha256:e3e6f8bc1ba30ddf381ace1a14340eed381cb984a1a59bd0f34b5be3b5d49cfa", size = 1100285, upload-time = "2026-08-11T18:46:59.035Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b5/6e/ef3676470109552dd10d01c767ac68cb1cdcf8cef4c0ec08509b9920d43c/openai-3.76.1.tar.gz", hash = "sha256:04d08c01d7ed55cee7adb92476b4832f17f153e361acd8c7beb7f719cde89201", size = 2804357, upload-time = "2026-12-23T03:13:13.377Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/64/a8/bb76c7356de8ad57f59d5ff993d434df0607f07f08bcc9c9a5c275e399c0/openai-2.54.0-py3-none-any.whl", hash = "sha256:89089789197ccdb87f173a03145ed1598d00795220c93e96cf712b1cbf5e5f2b", size = 1660351, upload-time = "2026-08-11T18:46:56.684Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/61/ece77de9ae7836ad65189d32c01ad19cb646e65fb3255d77ba7e7c919796/openai-3.76.1-py3-none-any.whl", hash = "sha256:7f19d5b371e35f9b95d78b1c2102ce50081dae78ff322d920bdc5b1a9de25eb8", size = 2812457, upload-time = "2026-12-23T03:13:11.474Z" },
 ]
 
 [[package]]
@@ -2529,23 +2527,22 @@ wheels = [
 
 [[package]]
 name = "pinecone"
-version = "10.3.0"
+version = "11.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
     { name = "httpx", extra = ["http2"] },
     { name = "msgspec" },
-    { name = "orjson" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f3/e7/f4e71ee0bd4ce48cec272eb0faa877e7e3c4fa4564e78133a7cc4027c9c3/pinecone-10.3.0.tar.gz", hash = "sha256:46887083d9c42f2208c8e0c61ee1a4f212788d5d452b9f67aa60e2e0b32be60d", size = 556786, upload-time = "2026-11-03T00:12:19.325Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/d4/365db594a77425a6f84a74f08ab19e1fb7824fdbf7e2851397b109aa0b85/pinecone-11.1.0.tar.gz", hash = "sha256:ac2409ceaf704c67ab81ca211f2667643a5ea926c1a24627310a32c93a71fd05", size = 638787, upload-time = "2026-12-18T22:41:48.446Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1b/00/baed4b82ee90016eb61026fed782de8ef6df953c6c16ed374c6eeef7d84a/pinecone-10.3.0-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:2739dd946442266a42f2deb48219d2eb5d73335a0bb1cb379e86316d5982ee83", size = 3089885, upload-time = "2026-11-03T00:12:05.026Z" },
-    { url = "https://files.pythonhosted.org/packages/ae/49/6b8f406bb885c79de57c528f2330c48b84d2907bc601bf54b4209b88a74a/pinecone-10.3.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:938f600778372e74e815efc91fc54a1e886150aea9edde11287f4e3061f30629", size = 3075091, upload-time = "2026-11-03T00:12:07.097Z" },
-    { url = "https://files.pythonhosted.org/packages/ab/5e/bad4914e82d9eefeaca3752b4ed87b951cd57a46fce2976fe33623038a77/pinecone-10.3.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:a5dbcda8e8a30cf045a9500921adccad26ba93250552fd3663f108fa735890d0", size = 3387566, upload-time = "2026-11-03T00:12:09.475Z" },
-    { url = "https://files.pythonhosted.org/packages/97/9a/817f9de28528bf4d1a0042b0cf7f0e6d504dccdee9c0dd7842ae2d6da164/pinecone-10.3.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:50838bdb516eb6c096746ff69cd503b1b0685b5ed436b7c507654a6265b19d99", size = 3326766, upload-time = "2026-11-03T00:12:11.4Z" },
-    { url = "https://files.pythonhosted.org/packages/03/6a/8fadf6d15b309eac92b2bed9656f3decf58e227ef5d5e31a6686eac23105/pinecone-10.3.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:dc38ee7941a7b7ef58bc95e2dd4cd21baf25c53ed4c7c4074205e4ccebadf7e2", size = 3565034, upload-time = "2026-11-03T00:12:13.277Z" },
-    { url = "https://files.pythonhosted.org/packages/24/98/07e4d1d36c484fe2a1fee8e132eab9b4ebe2c52447bd74cf60e185bc7beb/pinecone-10.3.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:618a3d0d7f7e66efc81e6a9ef0a144e6b9a4a4e7ddc026bceab360c61e332a48", size = 3606329, upload-time = "2026-11-03T00:12:15.198Z" },
-    { url = "https://files.pythonhosted.org/packages/d6/12/5be66cf49125140e5f7d8db8fcef2277b9101eae5ebaff8ff3ee5cc1e57e/pinecone-10.3.0-cp310-abi3-win_amd64.whl", hash = "sha256:725b7f5fe52e8d90fe62f93321bbaa0f6c5b2bb68130d9638e5a5ba21baf4902", size = 2965476, upload-time = "2026-11-03T00:12:17.52Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/e8/4a1a2d6c5d30f1c181321b80f19a6fc19c42eea632efa8b4a48f467a720b/pinecone-11.1.0-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:022aeacd59958d100f11b817a15208d793d86aab97dd9cf8c050e1ee68fc3597", size = 3346024, upload-time = "2026-12-18T22:41:35.411Z" },
+    { url = "https://files.pythonhosted.org/packages/19/6b/01e242f338747bfedeb62ad19ab0ca5bba26ac3f5fb7e4c29c664212c871/pinecone-11.1.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:52c4f7c89507eaaf44aab63bed0cd13b5cf9c042f62196c89d1eadbe79bdc9b2", size = 3349729, upload-time = "2026-12-18T22:41:37.514Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/1c/2ac30d10d86736ea8b628708247602b0142d0f05ce38f99b5630505d5f25/pinecone-11.1.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:430ade40b6be7bbe070f1c9d994727cd8345cfec0dcb03ec4b946e0f7be87c6d", size = 3690102, upload-time = "2026-12-18T22:41:41.224Z" },
+    { url = "https://files.pythonhosted.org/packages/e0/11/8058a42d6bc1b8be8b06d4b7d27025d7dad33cd6e87ea1182a0db8fb33a0/pinecone-11.1.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:fffd9c2f41287d6536a955e6f350b06f4de7653f7cdfaf814e4859c5189247ff", size = 3618572, upload-time = "2026-12-18T22:41:42.631Z" },
+    { url = "https://files.pythonhosted.org/packages/09/d0/f146133e5ece78e05decec6714f8eec20fa9c1cea8bf8b15ee782b2c34f7/pinecone-11.1.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:808cea9a115fd0d38f01839a1bdcc72ddd189c4d24bed81f1a5eee534ac2511f", size = 3867444, upload-time = "2026-12-18T22:41:44.141Z" },
+    { url = "https://files.pythonhosted.org/packages/03/19/195eb1f86d1427dac300ba875c39e1ebc4e20bda8352515019f45d29b0ce/pinecone-11.1.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:8669030e64ec057e6d21cf394e186de05a596fdf7048ca46eb25a3c35e20f595", size = 3910251, upload-time = "2026-12-18T22:41:45.648Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/a6/1539933ab624c4ecd94c558a697fad9cccb219c4f41000cc6b3a323b686d/pinecone-11.1.0-cp310-abi3-win_amd64.whl", hash = "sha256:f7972ebe7d9eb63b40a07180657e81e60c010bb8906d4de19dd2de0346efbb2e", size = 3272176, upload-time = "2026-12-18T22:41:47.06Z" },
 ]
 
 [[package]]
@@ -2702,13 +2699,13 @@ requires-dist = [
     { name = "google-cloud-aiplatform", marker = "extra == 'google'", specifier = "==2.7.0" },
     { name = "google-cloud-storage", marker = "python_full_version >= '3.13' and extra == 'google'", specifier = "==3.12.0" },
     { name = "google-cloud-storage", marker = "python_full_version < '3.13' and extra == 'google'", specifier = "==2.10.0" },
-    { name = "gunicorn", specifier = "==26.2.0" },
+    { name = "gunicorn", specifier = "==27.0.1" },
     { name = "html2text", specifier = "==2025.4.15" },
     { name = "jinja2", specifier = "==3.1.6" },
     { name = "langchain", marker = "extra == 'langchain'" },
     { name = "langchain-core", marker = "extra == 'langchain'" },
     { name = "langchain-openai", marker = "extra == 'langchain'" },
-    { name = "langfuse", specifier = "==4.18.0" },
+    { name = "langfuse", specifier = "==5.3.0" },
     { name = "litellm", specifier = "==1.110.1" },
     { name = "loguru", specifier = "==0.8.0" },
     { name = "mangum", marker = "extra == 'lambda'", specifier = "==0.22.0" },
@@ -2725,7 +2722,7 @@ requires-dist = [
     { name = "pydantic-settings", specifier = "==2.16.2" },
     { name = "pygithub", marker = "extra == 'github'", specifier = ">=2.10,<3" },
     { name = "pyjwt", specifier = ">=2.15.1,<3" },
-    { name = "python-gitlab", marker = "extra == 'gitlab'", specifier = "==8.6.0" },
+    { name = "python-gitlab", marker = "extra == 'gitlab'", specifier = "==9.1.0" },
     { name = "pyyaml", specifier = "==6.0.4" },
     { name = "regex", specifier = "==2026.11.7" },
     { name = "starlette", specifier = ">=1.6.0,<2" },
@@ -2754,7 +2751,7 @@ integration-dev = [{ name = "pr-agent", extras = ["all"] }]
 similar-issue = [
     { name = "lancedb", specifier = "==0.41.0" },
     { name = "pandas" },
-    { name = "pinecone", specifier = "==10.3.0" },
+    { name = "pinecone", specifier = "==11.1.0" },
     { name = "qdrant-client", specifier = "==1.20.0" },
 ]
 
@@ -3253,15 +3250,15 @@ wheels = [
 
 [[package]]
 name = "python-gitlab"
-version = "8.6.0"
+version = "9.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
     { name = "requests-toolbelt" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5c/dc/292d32245ca35447b265c47a0ed9f35de1ab280a05da1da306b61a035833/python_gitlab-8.6.0.tar.gz", hash = "sha256:d1602164fb58ab280ceef460faf015cec6e7d83bb2d9cbae44ba448adb5568ef", size = 423347, upload-time = "2026-09-28T03:13:53.86Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ec/0b/03a4495c2c5884e4a314f16c7dbfe22007e779606c275569bbac33b67b84/python_gitlab-9.1.0.tar.gz", hash = "sha256:1042639bd1422bff8231472bfb708166ce4f7252bf7c78efe1e5f6033267bffa", size = 431903, upload-time = "2026-12-23T07:29:03.152Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/55/aa/9c96a88d79453eaea91f301c318dc3c5e95b195087759fd94fedf1104386/python_gitlab-8.6.0-py3-none-any.whl", hash = "sha256:34fee7e5576cf01982c4bfa98f94d50e24733edb66beba3cb8ef286287723019", size = 159654, upload-time = "2026-09-28T03:13:52.285Z" },
+    { url = "https://files.pythonhosted.org/packages/86/8a/77653770c5f08fd546ad51a3abb57a0c14a2831cdb4ff7b77a3444913b34/python_gitlab-9.1.0-py3-none-any.whl", hash = "sha256:70facb651aa05adc344cb4ea7b27868853f766c67bfbd4e4742dba9440a0f2b4", size = 161616, upload-time = "2026-12-23T07:29:01.41Z" },
 ]
 
 [[package]]
